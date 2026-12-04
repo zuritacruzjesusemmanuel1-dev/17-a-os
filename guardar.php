@@ -1,39 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración del documento HTML -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<?php
-require_once "conexion.php";
+    <!-- Título de la página de registro -->
+    <title>Registro de usuarios</title>
 
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    <!-- Conexión con Bootstrap para utilizar sus estilos -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
-    $nombre = trim($_POST["nombre"] ?? "");
-    $apellido = trim($_POST["apellido"] ?? "");
+    <!-- Conexión con la hoja de estilos personalizada -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
 
-    if (
-        $nombre === "" ||
-        $apellido === "" ||
-        mb_strlen($nombre) > 150 ||
-                mb_strlen($apellido) > 150
-    ) {
-        die("Ingresa un nombre y apellido válidos.");
-    }
+<body>
 
-    $sql = "INSERT INTO alumnos (nombre, apellido) VALUES (?, ?)";
+    <!-- Contenedor principal del formulario de registro -->
+    <div class="login-card">
 
-    $stmt = $conexion->prepare($sql);
+        <!-- Encabezado del formulario -->
+        <h2>Crear cuenta</h2>
 
-    $stmt->bind_param("ss", $nombre, $apellido);
+        <!-- Formulario donde el alumno ingresa sus datos -->
+        <form id="registroForm">
 
-    if ($stmt->execute()) {
-        echo "<h2>¡Alumno registrado correctamente!</h2>";
-        echo '<a href="pipi.php">Registrar otro alumno</a>';
-    } else {
-        echo "Error al guardar el alumno: " . $stmt->error;
-    }
+            <!-- Campo para ingresar el nombre completo -->
+            <div class="mb-3">
+                <label for="nombre" class="form-label">
+                    Nombre completo
+                </label>
+                <input type="text"
+                    class="form-control"
+                    id="nombre"
+                    required>
+            </div>
 
-    $stmt->close();
+            <!-- Campo para ingresar el número de control del alumno -->
+            <div class="mb-3">
+                <label for="control" class="form-label">
+                    Número de control
+                </label>
+                <input type="text"
+                    class="form-control"
+                    id="control"
+                    required>
+            </div>
 
-} else {
-    echo "Acceso no permitido.";
-}
+            <!-- Lista para seleccionar el semestre que cursa el alumno -->
+            <div class="mb-3">
+                <label for="semestre" class="form-label">
+                    Semestre
+                </label>
+                <select class="form-control"
+                    id="semestre"
+                    required>
+                    <option value="">Selecciona tu semestre</option>
+                    <option value="1">1°</option>
+                    <option value="2">2°</option>
+                    <option value="3">3°</option>
+                    <option value="4">4°</option>
+                    <option value="5">5°</option>
+                    <option value="6">6°</option>
+                </select>
+            </div>
 
-$conexion->close();
-?>
+            <!-- Campo para escribir la especialidad del alumno -->
+            <div class="mb-3">
+                <label for="especialidad" class="form-label">
+                    Especialidad
+                </label>
+                <input type="text"
+                    class="form-control"
+                    id="especialidad"
+                    required>
+            </div>
+
+            <!-- Lista para seleccionar el turno escolar -->
+            <div class="mb-3">
+                <label for="turno" class="form-label">
+                    Turno
+                </label>
+                <select class="form-control"
+                    id="turno"
+                    required>
+                    <option value="">Selecciona tu turno</option>
+                    <option value="Matutino">Matutino</option>
+                    <option value="Vespertino">Vespertino</option>
+                </select>
+            </div>
+
+            <!-- Campo para crear una contraseña de mínimo 8 caracteres -->
+            <div class="mb-3">
+                <label for="password" class="form-label">
+                    Contraseña
+                </label>
+
+                <input type="password"
+                    class="form-control"
+                    id="password"
+                    minlength="8"
+                    required>
+            </div>
+
+            <!-- Campo para confirmar que la contraseña sea correcta -->
+            <div class="mb-3">
+                <label for="confirmar" class="form-label">
+                    Confirmar contraseña
+                </label>
+
+                <input type="password"
+                    class="form-control"
+                    id="confirmar"
+                    minlength="8"
+                    required>
+            </div>
+
+            <!-- Botón que envía los datos para crear la cuenta -->
+            <button type="submit"
+                class="btn btn-success btn-login">
+                Registrarme
+            </button>
+
+            <!-- Enlace para regresar al inicio de sesión -->
+            <div class="text-center mt-3">
+                <a href="login.html">
+                    ¿Ya tienes cuenta? Inicia sesión
+                </a>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Conecta el archivo JavaScript que procesa el registro -->
+    <script src="registro.js"></script>
+
+</body>
+</html>
