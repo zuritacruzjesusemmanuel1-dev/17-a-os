@@ -1,30 +1,31 @@
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configuración del documento HTML -->
+    <!-- esta es la Configuración del documento HTML -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Título de la página de registro -->
+    <!-- este es el Título de la página de registro -->
     <title>Registro de usuarios</title>
 
-    <!-- Conexión con Bootstrap para utilizar sus estilos -->
+    <!--  esta es una Conexión con Bootstrap para utilizar sus estilos -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet">
 
-    <!-- Conexión con la hoja de estilos personalizada -->
+    <!-- esta es la Conexión con la hoja de estilos personalizada -->
     <link rel="stylesheet" href="estilo.css">
 </head>
 
 <body>
 
-    <!-- Contenedor principal del formulario de registro -->
+    <!--este es el Contenedor principal del formulario de registro -->
     <div class="login-card">
 
-        <!-- Encabezado del formulario -->
         <h2>Crear cuenta</h2>
 
-        <!-- Formulario donde el alumno ingresa sus datos -->
+        <!-- este es un Formulario donde el alumno ingresa sus datos -->
         <form id="registroForm">
 
             <!-- Campo para ingresar el nombre completo -->
@@ -38,7 +39,7 @@
                     required>
             </div>
 
-            <!-- Campo para ingresar el número de control del alumno -->
+            <!--este es un Campo para ingresar el número de control del alumno -->
             <div class="mb-3">
                 <label for="control" class="form-label">
                     Número de control
@@ -49,7 +50,7 @@
                     required>
             </div>
 
-            <!-- Lista para seleccionar el semestre que cursa el alumno -->
+            <!--  la Lista para seleccionar el semestre que cursa el alumno -->
             <div class="mb-3">
                 <label for="semestre" class="form-label">
                     Semestre
@@ -67,7 +68,7 @@
                 </select>
             </div>
 
-            <!-- Campo para escribir la especialidad del alumno -->
+            <!-- otro Campo para escribir la especialidad del alumno -->
             <div class="mb-3">
                 <label for="especialidad" class="form-label">
                     Especialidad
@@ -78,7 +79,7 @@
                     required>
             </div>
 
-            <!-- Lista para seleccionar el turno escolar -->
+            <!-- esta es la Lista para seleccionar el turno escolar -->
             <div class="mb-3">
                 <label for="turno" class="form-label">
                     Turno
@@ -92,7 +93,7 @@
                 </select>
             </div>
 
-            <!-- Campo para crear una contraseña de mínimo 8 caracteres -->
+            <!--un Campo para crear una contraseña de mínimo 8 caracteres -->
             <div class="mb-3">
                 <label for="password" class="form-label">
                     Contraseña
@@ -105,7 +106,7 @@
                     required>
             </div>
 
-            <!-- Campo para confirmar que la contraseña sea correcta -->
+            <!--el Campo para confirmar que la contraseña sea correcta -->
             <div class="mb-3">
                 <label for="confirmar" class="form-label">
                     Confirmar contraseña
