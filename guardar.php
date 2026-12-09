@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- HTML document configuration -->
+    <!-- esta es la Configuración del documento HTML -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Registration page title -->
-    <title>User Registration</title>
+    <!-- este es el Título de la página de registro -->
+    <title>User registration</title>
 
-    <!-- Bootstrap connection -->
+    <!--  esta es una Conexión con Bootstrap para utilizar sus estilos -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet">
 
-    <!-- Custom stylesheet connection -->
+    <!-- esta es la Conexión con la hoja de estilos personalizada -->
     <link rel="stylesheet" href="estilo.css">
 </head>
 
 <body>
 
-    <!-- Main registration form container -->
+    <!--este es el Contenedor principal del formulario de registro -->
     <div class="login-card">
 
-        <h2>Create Account</h2>
+        <h2>Create account</h2>
 
-        <!-- Form where students enter their information -->
+        <!-- este es un Formulario donde el alumno ingresa sus datos -->
         <form id="registroForm">
 
-            <!-- Field to enter the full name -->
+            <!-- Campo para ingresar el nombre completo -->
             <div class="mb-3">
                 <label for="nombre" class="form-label">
-                    Full Name
+                    Full name
                 </label>
                 <input type="text"
                     class="form-control"
@@ -37,10 +37,10 @@
                     required>
             </div>
 
-            <!-- Field to enter the student's control number -->
+            <!--este es un Campo para ingresar el número de control del alumno -->
             <div class="mb-3">
                 <label for="control" class="form-label">
-                    Control Number
+                    Control number
                 </label>
                 <input type="text"
                     class="form-control"
@@ -48,7 +48,7 @@
                     required>
             </div>
 
-            <!-- List to select the student's semester -->
+            <!--  la Lista para seleccionar el semestre que cursa el alumno -->
             <div class="mb-3">
                 <label for="semestre" class="form-label">
                     Semester
@@ -57,19 +57,19 @@
                     id="semestre"
                     required>
                     <option value="">Select your semester</option>
-                    <option value="1">1st Semester</option>
-                    <option value="2">2nd Semester</option>
-                    <option value="3">3rd Semester</option>
-                    <option value="4">4th Semester</option>
-                    <option value="5">5th Semester</option>
-                    <option value="6">6th Semester</option>
+                    <option value="1">1st</option>
+                    <option value="2">2nd</option>
+                    <option value="3">3rd</option>
+                    <option value="4">4th</option>
+                    <option value="5">5th</option>
+                    <option value="6">6th</option>
                 </select>
             </div>
 
-            <!-- Field to enter the student's specialty -->
+            <!-- otro Campo para escribir la especialidad del alumno -->
             <div class="mb-3">
                 <label for="especialidad" class="form-label">
-                    Specialty
+                    Major
                 </label>
                 <input type="text"
                     class="form-control"
@@ -77,21 +77,21 @@
                     required>
             </div>
 
-            <!-- List to select the school shift -->
+            <!-- esta es la Lista para seleccionar el turno escolar -->
             <div class="mb-3">
                 <label for="turno" class="form-label">
-                    School Shift
+                    Shift
                 </label>
                 <select class="form-control"
                     id="turno"
                     required>
-                    <option value="">Select your school shift</option>
+                    <option value="">Select your shift</option>
                     <option value="Matutino">Morning</option>
                     <option value="Vespertino">Afternoon</option>
                 </select>
             </div>
 
-            <!-- Field to create a password with at least 8 characters -->
+            <!--un Campo para crear una contraseña de mínimo 8 caracteres -->
             <div class="mb-3">
                 <label for="password" class="form-label">
                     Password
@@ -104,10 +104,10 @@
                     required>
             </div>
 
-            <!-- Field to confirm the password -->
+            <!--el Campo para confirmar que la contraseña sea correcta -->
             <div class="mb-3">
                 <label for="confirmar" class="form-label">
-                    Confirm Password
+                    Confirm password
                 </label>
 
                 <input type="password"
@@ -117,13 +117,13 @@
                     required>
             </div>
 
-            <!-- Button to submit the registration information -->
+            <!-- Botón que envía los datos para crear la cuenta -->
             <button type="submit"
                 class="btn btn-success btn-login">
-                Register
+                Sign up
             </button>
 
-            <!-- Link to return to the login page -->
+            <!-- Enlace para regresar al inicio de sesión -->
             <div class="text-center mt-3">
                 <a href="login.html">
                     Already have an account? Log in
@@ -133,7 +133,7 @@
         </form>
     </div>
 
-    <!-- Connects the JavaScript file that processes registration -->
+    <!-- Conecta el archivo JavaScript que procesa el registro -->
     <script src="registro.js"></script>
 
 </body>
